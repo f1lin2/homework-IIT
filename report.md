@@ -20,3 +20,10 @@ git commit -m "Шаг 1-3: установка Git, создание репози
 Создана ветка report-branch командой:
 git checkout -b report-branch
 В ветке report-branch отчёт дополнен описанием шагов 4-5 и закоммичен.
+
+## Шаг 6. Слияние ветки
+Выполнены команды:
+git checkout main
+git merge report-branch
+Слияние прошло в режиме fast-forward: изменения из report-branch
+попали в основную ветку main.
