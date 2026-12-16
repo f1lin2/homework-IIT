@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Аудио — Мой сайт</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Мой учебный сайт</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="photos.html">Фотографии</a></li>
+            <li><a href="audio.html" class="active">Аудио</a></li>
+            <li><a href="video.html">Видео</a></li>
+        </ul>
+    </nav>
+
+    <div class="layout">
+        <main>
+            <h1>Аудиоплеер</h1>
+            <p>Прослушайте аудиофайл:</p>
+
+            <div class="media-box">
+                <audio controls>
+                    <source src="music/track.mp3" type="audio/mpeg">
+                    Ваш браузер не поддерживает воспроизведение аудио.
+                </audio>
+            </div>
+
+            <p>
+                <a class="btn" href="index.html">&larr; На главную</a>
+            </p>
+        </main>
+
+        <aside>
+            <h2>Боковая панель</h2>
+            <p>Навигация по сайту:</p>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="photos.html">Фотогалерея</a></li>
+                <li><a href="audio.html">Аудиоплеер</a></li>
+                <li><a href="video.html">Видеоплеер</a></li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; <span class="current-year"></span> Мой учебный сайт. Все права защищены.</p>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>

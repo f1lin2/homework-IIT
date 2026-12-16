@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Видео — Мой сайт</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Мой учебный сайт</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="photos.html">Фотографии</a></li>
+            <li><a href="audio.html">Аудио</a></li>
+            <li><a href="video.html" class="active">Видео</a></li>
+        </ul>
+    </nav>
+
+    <div class="layout">
+        <main>
+            <h1>Видеоплеер</h1>
+            <p>Посмотрите видеофайл:</p>
+
+            <div class="media-box">
+                <video controls width="600">
+                    <source src="video/clip.mp4" type="video/mp4">
+                    Ваш браузер не поддерживает воспроизведение видео.
+                </video>
+            </div>
+
+            <p>
+                <a class="btn" href="index.html">&larr; На главную</a>
+            </p>
+        </main>
+
+        <aside>
+            <h2>Боковая панель</h2>
+            <p>Навигация по сайту:</p>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="photos.html">Фотогалерея</a></li>
+                <li><a href="audio.html">Аудиоплеер</a></li>
+                <li><a href="video.html">Видеоплеер</a></li>
+            </ul>
+        </aside>
+    </div>
+    <footer>
+        <p>&copy; <span class="current-year"></span> Мой учебный сайт. Все права защищены.</p>
+    </footer>
+    
+    <script src="scripts/main.js"></script>
+</body>
+</html>

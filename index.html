@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная — Мой сайт</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header>
+        <h1>Мой учебный сайт</h1>
+    </header>
+
+    <!-- Панель навигации -->
+    <nav>
+        <ul>
+            <li><a href="index.html" class="active">Главная</a></li>
+            <li><a href="photos.html">Фотографии</a></li>
+            <li><a href="audio.html">Аудио</a></li>
+            <li><a href="video.html">Видео</a></li>
+        </ul>
+    </nav>
+
+    <!-- Содержимое + боковая панель -->
+    <div class="layout">
+        <main>
+            <h1>Добро пожаловать!</h1>
+            <p>
+                Это главная страница учебного сайта, созданного в рамках
+                практической работы №3. Сайт состоит из четырёх страниц:
+                главной и трёх дочерних. На каждой странице есть шапка,
+                панель навигации, содержимое, боковая панель и подвал.
+            </p>
+            <p>
+                Ниже вы можете перейти на дочерние страницы:
+            </p>
+            <a class="btn" href="photos.html">Перейти к фотографиям</a>
+            <a class="btn" href="audio.html">Перейти к аудио</a>
+            <a class="btn" href="video.html">Перейти к видео</a>
+        </main>
+
+        <aside>
+            <h2>Боковая панель</h2>
+            <p>Полезные ссылки:</p>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="photos.html">Фотогалерея</a></li>
+                <li><a href="audio.html">Аудиоплеер</a></li>
+                <li><a href="video.html">Видеоплеер</a></li>
+            </ul>
+        </aside>
+    </div>
+
+    <!-- Подвал -->
+    <footer>
+        <p>&copy; <span class="current-year"></span> Мой учебный сайт. Все права защищены.</p>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
