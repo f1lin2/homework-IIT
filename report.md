@@ -9,3 +9,14 @@
 Создана папка D:\homework_iit.
 Выполнена команда git init — создан репозиторий (.git).
 git status показал: On branch main, No commits yet.
+
+## Шаг 4. Первый коммит
+Выполнены команды:
+git add report.md
+git commit -m "Шаг 1-3: установка Git, создание репозитория и файла отчета"
+Создан первый коммит (root-commit) в ветке main.
+
+## Шаг 5. Ветка отчета
+Создана ветка report-branch командой:
+git checkout -b report-branch
+В ветке report-branch отчёт дополнен описанием шагов 4-5 и закоммичен.
