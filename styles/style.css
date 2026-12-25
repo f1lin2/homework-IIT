@@ -1,0 +1,120 @@
+/* Общие стили для всех страниц */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    color: #333333;
+}
+
+header {
+    background-color: #526b58;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+nav {
+    background-color: #333333;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+}
+
+nav a:hover {
+    background-color: #526b58;
+}
+
+nav a.active {
+    background-color: #526b58;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 25px auto;
+    display: flex;
+    gap: 20px;
+}
+
+main {
+    background-color: white;
+    padding: 20px;
+    width: 70%;
+}
+
+aside {
+    background-color: #dddddd;
+    padding: 20px;
+    width: 30%;
+}
+
+aside ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.gallery img {
+    width: 30%;
+    min-width: 150px;
+    height: auto;
+    object-fit: contain;
+}
+
+audio {
+    width: 100%;
+    margin: 15px 0;
+}
+
+video {
+    max-width: 100%;
+    height: auto;
+    margin: 15px 0;
+}
+
+footer {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 30px;
+}
+
+@media (max-width: 650px) {
+    .container {
+        flex-direction: column;
+    }
+
+    main,
+    aside {
+        width: auto;
+    }
+
+    nav a {
+        display: inline-block;
+        padding: 8px;
+    }
+}

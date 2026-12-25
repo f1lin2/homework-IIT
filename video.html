@@ -3,57 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Видео — Мой сайт</title>
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <title>Мой сайт - Видео</title>
     <link rel="stylesheet" href="styles/style.css">
 </head>
 <body>
-
     <header>
-        <h1>Мой учебный сайт</h1>
+        <h1>Мой сайт</h1>
     </header>
 
     <nav>
-        <ul>
-            <li><a href="index.html">Главная</a></li>
-            <li><a href="photos.html">Фотографии</a></li>
-            <li><a href="audio.html">Аудио</a></li>
-            <li><a href="video.html" class="active">Видео</a></li>
-        </ul>
+        <a href="index.html">Главная</a>
+        <a href="photos.html">Фотографии</a>
+        <a href="audio.html">Аудио</a>
+        <a class="active" href="video.html">Видео</a>
     </nav>
 
-    <div class="layout">
+    <div class="container">
         <main>
-            <h1>Видеоплеер</h1>
-            <p>Посмотрите видеофайл:</p>
-
-            <div class="media-box">
-                <video controls width="600">
-                    <source src="video/clip.mp4" type="video/mp4">
-                    Ваш браузер не поддерживает воспроизведение видео.
-                </video>
-            </div>
-
-            <p>
-                <a class="btn" href="index.html">&larr; На главную</a>
-            </p>
+            <h2>Видеозапись</h2>
+            <video id="videoPlayer" controls playsinline preload="metadata" width="600" poster="images/photo3.svg">
+                <source src="video/clip.mp4" type="video/mp4">
+                Ваш браузер не поддерживает видео.
+            </video>
+            <p id="videoError" class="media-error" hidden></p>
+            <p><a href="video/clip.mp4" download>Скачать видеофайл</a></p>
+            <p><a href="index.html">Вернуться на главную</a></p>
         </main>
 
         <aside>
-            <h2>Боковая панель</h2>
-            <p>Навигация по сайту:</p>
+            <h3>Разделы</h3>
             <ul>
                 <li><a href="index.html">Главная</a></li>
-                <li><a href="photos.html">Фотогалерея</a></li>
-                <li><a href="audio.html">Аудиоплеер</a></li>
-                <li><a href="video.html">Видеоплеер</a></li>
+                <li><a href="photos.html">Фотографии</a></li>
+                <li><a href="audio.html">Аудио</a></li>
+                <li><a href="video.html">Видео</a></li>
             </ul>
         </aside>
     </div>
+
     <footer>
-        <p>&copy; <span class="current-year"></span> Мой учебный сайт. Все права защищены.</p>
+        <p>Практическая работа № 6</p>
     </footer>
-    
     <script src="scripts/main.js"></script>
 </body>
 </html>

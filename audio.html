@@ -3,58 +3,49 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Аудио — Мой сайт</title>
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <title>Мой сайт - Аудио</title>
     <link rel="stylesheet" href="styles/style.css">
 </head>
 <body>
-
     <header>
-        <h1>Мой учебный сайт</h1>
+        <h1>Мой сайт</h1>
     </header>
 
     <nav>
-        <ul>
-            <li><a href="index.html">Главная</a></li>
-            <li><a href="photos.html">Фотографии</a></li>
-            <li><a href="audio.html" class="active">Аудио</a></li>
-            <li><a href="video.html">Видео</a></li>
-        </ul>
+        <a href="index.html">Главная</a>
+        <a href="photos.html">Фотографии</a>
+        <a class="active" href="audio.html">Аудио</a>
+        <a href="video.html">Видео</a>
     </nav>
 
-    <div class="layout">
+    <div class="container">
         <main>
-            <h1>Аудиоплеер</h1>
-            <p>Прослушайте аудиофайл:</p>
+            <h2>Аудиозапись</h2>
 
-            <div class="media-box">
-                <audio controls>
-                    <source src="music/track.mp3" type="audio/mpeg">
-                    Ваш браузер не поддерживает воспроизведение аудио.
-                </audio>
-            </div>
+            <audio id="audioPlayer" controls preload="metadata">
+                <source src="music/track.mp3" type="audio/mpeg">
+                Ваш браузер не поддерживает аудио.
+            </audio>
+            <p id="audioError" class="media-error" hidden></p>
+            <p><a href="music/track.mp3" download>Скачать аудиофайл</a></p>
 
-            <p>
-                <a class="btn" href="index.html">&larr; На главную</a>
-            </p>
+            <p><a href="index.html">Вернуться на главную</a></p>
         </main>
 
         <aside>
-            <h2>Боковая панель</h2>
-            <p>Навигация по сайту:</p>
+            <h3>Разделы</h3>
             <ul>
                 <li><a href="index.html">Главная</a></li>
-                <li><a href="photos.html">Фотогалерея</a></li>
-                <li><a href="audio.html">Аудиоплеер</a></li>
-                <li><a href="video.html">Видеоплеер</a></li>
+                <li><a href="photos.html">Фотографии</a></li>
+                <li><a href="audio.html">Аудио</a></li>
+                <li><a href="video.html">Видео</a></li>
             </ul>
         </aside>
     </div>
 
     <footer>
-        <p>&copy; <span class="current-year"></span> Мой учебный сайт. Все права защищены.</p>
+        <p>Практическая работа № 6</p>
     </footer>
-
     <script src="scripts/main.js"></script>
 </body>
 </html>
